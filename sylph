@@ -1,0 +1,10 @@
+var num = 7;
+console.log("el valor del numero:"  + num);
+let nombre = "isabela";
+var edad = 18;
+let sueldo = 50.000;
+var hijos = 2;
+console.log ("su nobre es: " +nombre + ", su edad es: " + edad + " años, el sueldo que usted quiere tener es de: " + sueldo + ", y a usted le gustaria tener: " + hijos + " hijos");
+let femenino = true;
+let masculino = false;
+console.log ("mi genero es femenino: " + femenino + ", mi genero es masculino: " + masculino );
